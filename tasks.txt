@@ -1,1 +1,2 @@
-Learn Bash scripting
+[COMPLETED] Learn Bash scripting
+[COMPLETED] Reading a book
