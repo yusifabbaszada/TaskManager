@@ -1,1 +1,1 @@
-[COMPLETED] Learn Bash scripting
+Learn Bash scripting
